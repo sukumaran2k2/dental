@@ -521,6 +521,13 @@ textarea {
 }
 
 
+/* Hero pills — stack on small & medium screens */
+@media (max-width: 959px) {
+  .hero-floating-pills {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Hero — phone */
 @media (max-width: 599px) {
   .hero-section {
