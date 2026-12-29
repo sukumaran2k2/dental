@@ -458,10 +458,10 @@ textarea {
   min-width: 0;
 }
 
-@media (min-width: 960px) {
+@media (min-width: 600px) {
   .hero-grid {
-    grid-template-columns: 1.22fr 0.78fr;
-    gap: clamp(2.5rem, 4vw, 5rem);
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: clamp(1.5rem, 3vw, 5rem);
   }
 }
 
@@ -520,13 +520,6 @@ textarea {
   }
 }
 
-/* Hero — tablet */
-@media (max-width: 959px) {
-  .hero-visual-card {
-    max-width: 500px;
-    margin-inline: auto;
-  }
-}
 
 /* Hero — phone */
 @media (max-width: 599px) {
