@@ -468,7 +468,7 @@ textarea {
 .hero-eyebrow {
   display: inline-flex;
   align-items: center;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 0.45rem;
   max-width: 100%;
   padding: 0.4rem 0.9rem;
@@ -476,9 +476,10 @@ textarea {
   background: var(--bg-tint);
   color: var(--brand-primary);
   font-weight: 700;
-  font-size: clamp(0.75rem, 1.1vw, 0.84rem);
+  font-size: clamp(0.68rem, 1.1vw, 0.84rem);
   letter-spacing: 0.02em;
   margin-bottom: 1.25rem;
+  white-space: nowrap;
 }
 
 .hero-title {
