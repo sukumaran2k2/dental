@@ -14,17 +14,16 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onBookClick }) => {
     <section id="top" className="hero-section">
       <div className="container hero-grid">
         <div>
-          <div className="hero-eyebrow">
-            <Star size={15} fill="currentColor" aria-hidden="true" />
-            <span>
-              {CLINIC_INFO.rating}★ ({CLINIC_INFO.reviewCount} Google Reviews) • {CLINIC_INFO.subtitle}
-            </span>
-          </div>
-
           <h1 className="hero-title">
             Precision dental, implant &amp; laser care at{' '}
             <span className="hero-title-highlight">{CLINIC_INFO.name}</span>.
           </h1>
+
+          <div className="hero-eyebrow">
+            <span>
+              {CLINIC_INFO.rating}★ ({CLINIC_INFO.reviewCount} Google Reviews) • {CLINIC_INFO.subtitle}
+            </span>
+          </div>
 
           <p className="hero-subtitle">
             Led by <strong>{CLINIC_INFO.doctorFull}</strong> ({CLINIC_INFO.doctorTitle}) in{' '}
