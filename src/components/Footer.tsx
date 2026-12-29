@@ -1,6 +1,6 @@
 import React from 'react';
 import { Clock, MapPin, Phone } from 'lucide-react';
-import { BrandToothIcon } from './DentalSvgIcons';
+
 import { CLINIC_INFO } from '../data/clinicData';
 
 const CURRENT_YEAR = new Date().getFullYear();

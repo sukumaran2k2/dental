@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Calendar, Menu, Phone, X } from 'lucide-react';
-import { BrandToothIcon } from './DentalSvgIcons';
+
 import { CLINIC_INFO } from '../data/clinicData';
 
 interface HeaderProps {
