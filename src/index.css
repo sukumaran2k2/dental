@@ -602,6 +602,101 @@ textarea {
   }
 }
 
+/* Hero responsive — medium screens (tablets) */
+@media (max-width: 959px) {
+  .hero-section {
+    padding-block: clamp(2rem, 4vw, 3rem) clamp(2.5rem, 5vw, 4rem);
+  }
+
+  .hero-grid {
+    text-align: center;
+  }
+
+  .hero-eyebrow {
+    justify-content: center;
+  }
+
+  .hero-subtitle {
+    margin-inline: auto;
+  }
+
+  .hero-cta-row {
+    justify-content: center;
+  }
+
+  .hero-trust-strip {
+    justify-items: center;
+    text-align: center;
+  }
+
+  .hero-visual-card {
+    max-width: 480px;
+    margin-inline: auto;
+  }
+}
+
+/* Hero responsive — small screens (phones) */
+@media (max-width: 599px) {
+  .hero-section {
+    padding-block: 1.5rem 2rem;
+  }
+
+  .hero-title {
+    font-size: clamp(1.45rem, 6vw, 1.85rem);
+    line-height: 1.18;
+  }
+
+  .hero-subtitle {
+    font-size: 0.92rem;
+  }
+
+  .hero-cta-row {
+    flex-direction: column;
+    gap: 0.65rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-cta-row .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero-trust-strip {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    padding-top: 1rem;
+  }
+
+  .hero-visual-card {
+    padding: 1rem;
+  }
+
+  .hero-visual-controls {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5rem;
+  }
+
+  .hero-visual-controls .live-badge {
+    justify-content: center;
+  }
+
+  .dental-scene-svg {
+    max-width: 260px;
+  }
+
+  .hero-floating-pills {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-eyebrow {
+    font-size: 0.72rem;
+    padding: 0.35rem 0.7rem;
+    justify-content: center;
+    text-align: center;
+  }
+}
+
 .floating-pill {
   background: var(--bg-page);
   border: 1px solid var(--border-subtle);
