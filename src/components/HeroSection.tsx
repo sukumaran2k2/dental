@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Calendar, Clock, MapPin, Pause, Phone, Play, Sparkles, Star } from 'lucide-react';
+import { Calendar, Clock, MapPin, Pause, Phone, Play, Sparkles } from 'lucide-react';
 import { HeroDentalIllustration } from './DentalSvgIcons';
 import { CLINIC_INFO } from '../data/clinicData';
 
