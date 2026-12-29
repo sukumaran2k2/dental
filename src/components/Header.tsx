@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Calendar, Menu, Phone, X } from 'lucide-react';
+import { Calendar, Maximize, Menu, Minimize, Phone, X } from 'lucide-react';
 
 import { CLINIC_INFO } from '../data/clinicData';
 
@@ -10,6 +10,21 @@ interface HeaderProps {
 export const Header: React.FC<HeaderProps> = ({ onBookClick }) => {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [isFullscreen, setIsFullscreen] = useState(false);
+
+  const toggleFullscreen = () => {
+    if (!document.fullscreenElement) {
+      document.documentElement.requestFullscreen();
+    } else {
+      document.exitFullscreen();
+    }
+  };
+
+  useEffect(() => {
+    const onFsChange = () => setIsFullscreen(!!document.fullscreenElement);
+    document.addEventListener('fullscreenchange', onFsChange);
+    return () => document.removeEventListener('fullscreenchange', onFsChange);
+  }, []);
 
   useEffect(() => {
     const onScroll = () => {
@@ -61,6 +76,14 @@ export const Header: React.FC<HeaderProps> = ({ onBookClick }) => {
           <button type="button" className="btn btn-primary" onClick={onBookClick}>
             <Calendar size={17} aria-hidden="true" />
             Book Visit
+          </button>
+          <button
+            type="button"
+            className="btn btn-ghost fullscreen-btn"
+            aria-label={isFullscreen ? 'Exit fullscreen' : 'Enter fullscreen'}
+            onClick={toggleFullscreen}
+          >
+            {isFullscreen ? <Minimize size={17} aria-hidden="true" /> : <Maximize size={17} aria-hidden="true" />}
           </button>
           <button
             type="button"

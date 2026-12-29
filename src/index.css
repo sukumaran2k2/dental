@@ -291,6 +291,11 @@ textarea {
   display: none;
 }
 
+.fullscreen-btn {
+  padding: 0.4rem;
+  border-radius: var(--radius-sm);
+}
+
 @media (min-width: 1200px) {
   .header-phone-link {
     display: inline-flex;
