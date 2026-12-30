@@ -48,23 +48,22 @@ export interface PatientHighlight {
 }
 
 export const CLINIC_INFO = {
-  name: "Dr. Agila's Dental Clinic",
+  name: 'Bright Smile Dental',
   subtitle: 'Multi Speciality Dental Clinic, Implant & Laser Centre',
-  doctorFull: 'Dr. E. Agila, BDS., MDS.',
+  doctorFull: 'Dr. Sarah Johnson, BDS., MDS.',
   doctorTitle: 'Dental Surgeon, Periodontist & Implantologist',
-  addressLine1: 'No. 45, Renugambal Nagar',
-  addressLandmark: 'Opposite Sai Baba Temple, OMR',
-  cityStatePin: 'Kelambakkam, Chennai - 603 103',
+  addressLine1: 'No. 12, Park Avenue',
+  addressLandmark: 'Near City Center Mall',
+  cityStatePin: 'Metro City - 100 001',
   fullAddress:
-    "Dr. Agila's Dental Clinic, No. 45, Renugambal Nagar, Kelambakkam, Chennai - 603 103",
-  phoneDisplay: '78452 61103',
-  phoneHref: 'tel:+917845261103',
-  whatsappHref: 'https://wa.me/917845261103',
-  directionsUrl:
-    'https://www.google.com/maps/search/?api=1&query=Dr.Agila%27s+dental+clinic+No.+45+Renugambal+Nagar+Kelambakkam+Chennai+603103',
-  shareUrl: 'https://share.google/qU3Ct3rZ8SCdp1VhZ',
+    'Bright Smile Dental, No. 12, Park Avenue, Metro City - 100 001',
+  phoneDisplay: '98765 43210',
+  phoneHref: 'tel:+919876543210',
+  whatsappHref: 'https://wa.me/919876543210',
+  directionsUrl: '#',
+  shareUrl: '#',
   rating: '5.0',
-  reviewCount: 103,
+  reviewCount: 150,
   timingsMorning: '10:00 AM – 1:00 PM',
   timingsEvening: '4:00 PM – 9:00 PM',
   hoursShort: 'Mon – Sat: 10 AM – 1 PM & 4 PM – 9 PM',
@@ -86,7 +85,7 @@ export const DENTAL_SERVICES: DentalService[] = [
   {
     id: 'implants-periodontics',
     name: 'Dental Implants & Periodontics',
-    tagline: 'Specialized gum care & implantology by Dr. E. Agila',
+    tagline: 'Specialized gum care & implantology',
     duration: '60–90 min',
     careBadge: 'MDS Specialist Care',
     description:
@@ -223,15 +222,15 @@ export const ORTHODONTIC_OPTIONS: OrthodonticOption[] = [
 
 export const CLINIC_SPECIALISTS: ClinicSpecialist[] = [
   {
-    id: 'dr-agila',
-    name: 'Dr. E. Agila, BDS., MDS.',
-    role: 'Dental Surgeon, Periodontist & Implantologist',
-    credentials: 'MDS (Periodontics & Implantology) • Chief Consultant',
-    availability: 'Mon–Sat: 10 AM–1 PM & 4 PM–9 PM',
-    bio: 'Founder of Dr. Agila’s Dental Clinic, specializing in periodontal gum care, dental implants, laser dentistry, and gentle patient-centered consultations.',
-    specialties: ['Periodontics', 'Dental Implants', 'Laser Dentistry'],
-    accentColor: '#0F4C5C',
-    initials: 'EA',
+    id: ‘dr-lead’,
+    name: ‘Dr. Sarah Johnson, BDS., MDS.’,
+    role: ‘Dental Surgeon, Periodontist & Implantologist’,
+    credentials: ‘MDS (Periodontics & Implantology) • Chief Consultant’,
+    availability: ‘Mon–Sat: 10 AM–1 PM & 4 PM–9 PM’,
+    bio: ‘Founder of Bright Smile Dental, specializing in periodontal gum care, dental implants, laser dentistry, and gentle patient-centered consultations.’,
+    specialties: [‘Periodontics’, ‘Dental Implants’, ‘Laser Dentistry’],
+    accentColor: ‘#0F4C5C’,
+    initials: ‘SJ’,
   },
   {
     id: 'orthodontic-unit',
@@ -260,16 +259,16 @@ export const CLINIC_SPECIALISTS: ClinicSpecialist[] = [
 export const PATIENT_HIGHLIGHTS: PatientHighlight[] = [
   {
     id: 'h1',
-    reviewerLabel: 'Kelambakkam Patient',
+    reviewerLabel: 'Happy Patient',
     treatment: 'Periodontal & Implant Care',
     rating: 5,
     quote:
-      'Dr. E. Agila explains every step clearly and makes you feel completely comfortable. Spotlessly clean clinic in Renugambal Nagar.',
+      'The doctor explains every step clearly and makes you feel completely comfortable. Spotlessly clean clinic.',
     tag: '5.0 ★ Google Review',
   },
   {
     id: 'h2',
-    reviewerLabel: 'OMR Resident',
+    reviewerLabel: 'Local Resident',
     treatment: 'Evening Visit & Root Canal',
     rating: 5,
     quote:
@@ -282,7 +281,7 @@ export const PATIENT_HIGHLIGHTS: PatientHighlight[] = [
     treatment: 'Orthodontic & Laser Care',
     rating: 5,
     quote:
-      'Modern multi-speciality setup with clear options for braces and aligners. Truly a 5-star dental clinic in Kelambakkam.',
+      'Modern multi-speciality setup with clear options for braces and aligners. Truly a 5-star dental clinic.',
     tag: '5.0 ★ Google Review',
   },
 ];

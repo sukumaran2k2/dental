@@ -10,7 +10,7 @@ const CARE_STEPS = [
   {
     step: '02',
     title: 'Transparent Smile Roadmap',
-    desc: 'Dr. E. Agila walks you through your treatment choices—from laser whitening to aligners or implants—with clear timelines.',
+    desc: 'Your dentist walks you through treatment choices—from laser whitening to aligners or implants—with clear timelines.',
   },
   {
     step: '03',

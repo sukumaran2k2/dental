@@ -27,7 +27,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onBookClick }) => {
 
           <p className="hero-subtitle">
             Led by <strong>{CLINIC_INFO.doctorFull}</strong> ({CLINIC_INFO.doctorTitle}) in{' '}
-            {CLINIC_INFO.addressLine1}, Kelambakkam. Comprehensive periodontics, dental implants,
+            {CLINIC_INFO.addressLine1}, {CLINIC_INFO.cityStatePin}. Comprehensive periodontics, dental implants,
             laser dentistry, and orthodontic braces &amp; aligners—open morning and evening.
           </p>
 
@@ -57,8 +57,8 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onBookClick }) => {
               <div className="trust-stat-label">&amp; 4 PM – 9 PM (Mon–Sat)</div>
             </div>
             <div>
-              <div className="trust-stat-value">Dr. E. Agila</div>
-              <div className="trust-stat-label">BDS., MDS. • Implantologist</div>
+              <div className="trust-stat-value">Expert Team</div>
+              <div className="trust-stat-label">Specialist Dental Care</div>
             </div>
           </div>
         </div>

@@ -9,9 +9,9 @@ export const TeamAndTestimonials: React.FC = () => {
         <div className="container">
           <div className="section-header centered reveal-card">
             <span className="section-eyebrow">Clinical Team</span>
-            <h2 className="section-title">Led by Dr. Agila &amp; Specialist Care</h2>
+            <h2 className="section-title">Expert Team &amp; Specialist Care</h2>
             <p className="section-lead">
-              Patients across Kelambakkam and OMR trust our clean, modern clinic for clear
+              Patients trust our clean, modern clinic for clear
               explanations, unhurried consultations, and gentle treatment.
             </p>
           </div>
@@ -75,7 +75,7 @@ export const TeamAndTestimonials: React.FC = () => {
             <span className="section-eyebrow">
               {CLINIC_INFO.rating}★ Across {CLINIC_INFO.reviewCount} Google Reviews
             </span>
-            <h2 className="section-title">Loved by patients across Kelambakkam &amp; OMR</h2>
+            <h2 className="section-title">Loved by our patients</h2>
             <p className="section-lead">
               Rated 5.0 out of 5 on Google for hygiene, gentle dental care, and attentive
               consultations.

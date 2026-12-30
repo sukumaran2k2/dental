@@ -43,7 +43,11 @@ export const Header: React.FC<HeaderProps> = ({ onBookClick }) => {
     <header className={`site-header ${scrolled ? 'is-scrolled' : ''}`}>
       <div className="container header-inner">
         <a href="#top" className="brand-logo">
-          <img src="/images/logo.png" alt={CLINIC_INFO.name} className="brand-logo-img" />
+          <span className="brand-logo-mark">🦷</span>
+          <span>
+            {CLINIC_INFO.name}
+            <span className="brand-logo-sub">{CLINIC_INFO.subtitle}</span>
+          </span>
         </a>
 
         <nav className="nav-links" aria-label="Primary navigation">
@@ -57,7 +61,7 @@ export const Header: React.FC<HeaderProps> = ({ onBookClick }) => {
             Care Process
           </a>
           <a href="#doctors" className="nav-link">
-            Dr. E. Agila
+            Our Doctor
           </a>
           <a href="#book-appointment" className="nav-link">
             Book Visit
@@ -110,7 +114,7 @@ export const Header: React.FC<HeaderProps> = ({ onBookClick }) => {
             Care Process
           </a>
           <a href="#doctors" className="nav-link" onClick={handleNavClick}>
-            Dr. E. Agila, BDS., MDS.
+            Our Doctor
           </a>
           <a href="#book-appointment" className="nav-link" onClick={handleNavClick}>
             Book Appointment

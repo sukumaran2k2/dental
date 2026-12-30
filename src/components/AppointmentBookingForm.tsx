@@ -257,9 +257,9 @@ export const AppointmentBookingForm: React.FC<AppointmentBookingFormProps> = ({
     const icsContent = [
       'BEGIN:VCALENDAR',
       'VERSION:2.0',
-      'PRODID:-//Dr. Agilas Dental Clinic//Appointment//EN',
+      'PRODID:-//Bright Smile Dental//Appointment//EN',
       'BEGIN:VEVENT',
-      `UID:${receipt.referenceId}@dragilasdental.in`,
+      `UID:${receipt.referenceId}@brightsmiledental.com`,
       `DTSTART:${dtStart}`,
       `DTEND:${dtEnd}`,
       `SUMMARY:Dental Visit: ${receipt.serviceName} - ${CLINIC_INFO.name}`,
@@ -290,7 +290,7 @@ export const AppointmentBookingForm: React.FC<AppointmentBookingFormProps> = ({
 
   const whatsappConfirmHref = receipt
     ? `${CLINIC_INFO.whatsappHref}?text=${encodeURIComponent(
-        `Hello Dr. Agila's Dental Clinic, I would like to confirm my appointment:\nRef: ${receipt.referenceId}\nName: ${receipt.patientName} (${receipt.patientType})\nTreatment: ${receipt.serviceName}\nDate: ${receipt.date} at ${receipt.timeLabel}\nPhone: ${receipt.phone}${
+        `Hello Bright Smile Dental, I would like to confirm my appointment:\nRef: ${receipt.referenceId}\nName: ${receipt.patientName} (${receipt.patientType})\nTreatment: ${receipt.serviceName}\nDate: ${receipt.date} at ${receipt.timeLabel}\nPhone: ${receipt.phone}${
           receipt.notes ? `\nNotes: ${receipt.notes}` : ''
         }`
       )}`
@@ -317,8 +317,7 @@ export const AppointmentBookingForm: React.FC<AppointmentBookingFormProps> = ({
               {CLINIC_INFO.doctorTitle}
             </p>
             <p style={{ color: 'rgba(255,255,255,0.88)', fontSize: '0.95rem' }}>
-              {CLINIC_INFO.subtitle} — located at Renugambal Nagar, Kelambakkam (opposite Sai Baba
-              Temple).
+              {CLINIC_INFO.subtitle} — located at {CLINIC_INFO.addressLine1}, {CLINIC_INFO.cityStatePin}.
             </p>
 
             <ul className="booking-info-list">
@@ -627,7 +626,7 @@ export const AppointmentBookingForm: React.FC<AppointmentBookingFormProps> = ({
                       type="tel"
                       inputMode="tel"
                       autoComplete="tel"
-                      placeholder="e.g. 78452 61103"
+                      placeholder="e.g. 98765 43210"
                       required
                       pattern="[0-9()+\-\s]{10,16}"
                       enterKeyHint="next"
@@ -637,7 +636,7 @@ export const AppointmentBookingForm: React.FC<AppointmentBookingFormProps> = ({
                     />
                     <div id="phone-error" className="error-msg">
                       <AlertCircle size={15} aria-hidden="true" />
-                      <span>Enter a valid 10-digit mobile number (e.g. 78452 61103).</span>
+                      <span>Enter a valid 10-digit mobile number (e.g. 98765 43210).</span>
                     </div>
                   </div>
                 </div>

@@ -19,7 +19,8 @@ export const Footer: React.FC = () => {
                 marginBottom: '0.9rem',
               }}
             >
-              <img src="/images/logo.png" alt={CLINIC_INFO.name} className="brand-logo-img footer-logo-img" />
+              <span className="brand-logo-mark" style={{ fontSize: '1.5rem' }}>🦷</span>
+              <strong style={{ fontSize: '1.1rem', color: '#ffffff' }}>{CLINIC_INFO.name}</strong>
             </div>
             <p style={{ fontSize: '0.9rem', lineHeight: 1.6, margin: '0 0 0.45rem 0', color: '#5EEAD4', fontWeight: 600 }}>
               {CLINIC_INFO.doctorFull}
@@ -43,7 +44,7 @@ export const Footer: React.FC = () => {
                 <a href="#smile-journey">Care Process</a>
               </li>
               <li>
-                <a href="#doctors">Dr. E. Agila &amp; Team</a>
+                <a href="#doctors">Our Doctor &amp; Team</a>
               </li>
               <li>
                 <a href="#book-appointment">Book Appointment</a>
@@ -84,7 +85,7 @@ export const Footer: React.FC = () => {
           <span>
             © {CURRENT_YEAR} {CLINIC_INFO.name}. All rights reserved.
           </span>
-          <span>{CLINIC_INFO.subtitle} • Kelambakkam, Chennai - 603 103</span>
+          <span>{CLINIC_INFO.subtitle} • {CLINIC_INFO.cityStatePin}</span>
         </div>
       </div>
     </footer>

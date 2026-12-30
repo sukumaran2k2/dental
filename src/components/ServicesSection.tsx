@@ -13,7 +13,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
       <div className="container">
         <div className="section-header centered reveal-card">
           <span className="section-eyebrow">Our Treatments</span>
-          <h2 className="section-title">Comprehensive dental care in Kelambakkam</h2>
+          <h2 className="section-title">Comprehensive dental care for your family</h2>
           <p className="section-lead">
             From routine checkups and laser dentistry to fixed prosthodontics and oral surgery,
             every treatment is tailored around your comfort and long-term oral health.
