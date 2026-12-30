@@ -222,15 +222,15 @@ export const ORTHODONTIC_OPTIONS: OrthodonticOption[] = [
 
 export const CLINIC_SPECIALISTS: ClinicSpecialist[] = [
   {
-    id: ‘dr-lead’,
-    name: ‘Dr. Sarah Johnson, BDS., MDS.’,
-    role: ‘Dental Surgeon, Periodontist & Implantologist’,
-    credentials: ‘MDS (Periodontics & Implantology) • Chief Consultant’,
-    availability: ‘Mon–Sat: 10 AM–1 PM & 4 PM–9 PM’,
-    bio: ‘Founder of Bright Smile Dental, specializing in periodontal gum care, dental implants, laser dentistry, and gentle patient-centered consultations.’,
-    specialties: [‘Periodontics’, ‘Dental Implants’, ‘Laser Dentistry’],
-    accentColor: ‘#0F4C5C’,
-    initials: ‘SJ’,
+    id: 'dr-lead',
+    name: 'Dr. Sarah Johnson, BDS., MDS.',
+    role: 'Dental Surgeon, Periodontist & Implantologist',
+    credentials: 'MDS (Periodontics & Implantology) • Chief Consultant',
+    availability: 'Mon\u2013Sat: 10 AM\u20131 PM & 4 PM\u20139 PM',
+    bio: 'Founder of Bright Smile Dental, specializing in periodontal gum care, dental implants, laser dentistry, and gentle patient-centered consultations.',
+    specialties: ['Periodontics', 'Dental Implants', 'Laser Dentistry'],
+    accentColor: '#0F4C5C',
+    initials: 'SJ',
   },
   {
     id: 'orthodontic-unit',
