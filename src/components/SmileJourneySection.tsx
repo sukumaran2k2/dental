@@ -55,7 +55,7 @@ export const SmileJourneySection: React.FC = () => {
   return (
     <section id="smile-journey" className="section section-alt">
       <div className="container">
-        <div className="section-header">
+        <div className="section-header reveal-card">
           <span className="section-eyebrow">Real Smile Transformation</span>
           <h2 className="section-title">See the difference before you begin</h2>
           <p className="section-lead">

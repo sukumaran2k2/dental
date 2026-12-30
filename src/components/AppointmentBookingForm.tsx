@@ -299,7 +299,7 @@ export const AppointmentBookingForm: React.FC<AppointmentBookingFormProps> = ({
   return (
     <section id="book-appointment" className="section booking-section">
       <div className="container">
-        <div className="section-header centered">
+        <div className="section-header centered reveal-card">
           <span className="section-eyebrow">Online Scheduling</span>
           <h2 id={headingId} className="section-title">
             Book your visit at {CLINIC_INFO.name}

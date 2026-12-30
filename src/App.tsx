@@ -15,26 +15,22 @@ export function App() {
 
   // Progressive fallback for scroll-progress & scroll-reveal when CSS animation-timeline isn't supported
   useEffect(() => {
-    const supportsScrollTimeline = CSS.supports('animation-timeline: scroll()');
-    const supportsViewTimeline = CSS.supports(
-      '(animation-timeline: view()) and (animation-range: entry)'
-    );
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    let onScroll: (() => void) | undefined;
-    if (!supportsScrollTimeline && !prefersReducedMotion) {
-      onScroll = () => {
-        const doc = document.documentElement;
-        const max = doc.scrollHeight - doc.clientHeight;
-        const progress = max > 0 ? window.scrollY / max : 0;
-        doc.style.setProperty('--scroll-progress', String(progress));
-      };
+    const onScroll = () => {
+      const doc = document.documentElement;
+      const max = doc.scrollHeight - doc.clientHeight;
+      const progress = max > 0 ? window.scrollY / max : 0;
+      doc.style.setProperty('--scroll-progress', String(progress));
+    };
+    if (!prefersReducedMotion) {
       onScroll();
       window.addEventListener('scroll', onScroll, { passive: true });
     }
 
     let observer: IntersectionObserver | undefined;
-    if (!supportsViewTimeline && !prefersReducedMotion) {
+    let mutationObserver: MutationObserver | undefined;
+    if (!prefersReducedMotion) {
       document.documentElement.classList.add('reveal-ready');
       observer = new IntersectionObserver(
         (entries) => {
@@ -45,14 +41,23 @@ export function App() {
             }
           }
         },
-        { threshold: 0.12 }
+        { threshold: 0.1 }
       );
-      document.querySelectorAll('.reveal-card').forEach((el) => observer?.observe(el));
+
+      const observeAll = () => {
+        document.querySelectorAll('.reveal-card:not(.is-visible)').forEach((el) => observer?.observe(el));
+      };
+
+      requestAnimationFrame(observeAll);
+
+      mutationObserver = new MutationObserver(observeAll);
+      mutationObserver.observe(document.body, { childList: true, subtree: true });
     }
 
     return () => {
-      if (onScroll) window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('scroll', onScroll);
       observer?.disconnect();
+      mutationObserver?.disconnect();
     };
   }, []);
 

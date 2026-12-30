@@ -7,7 +7,7 @@ export const TeamAndTestimonials: React.FC = () => {
     <>
       <section id="doctors" className="section">
         <div className="container">
-          <div className="section-header centered">
+          <div className="section-header centered reveal-card">
             <span className="section-eyebrow">Clinical Team</span>
             <h2 className="section-title">Led by Dr. Agila &amp; Specialist Care</h2>
             <p className="section-lead">
@@ -71,7 +71,7 @@ export const TeamAndTestimonials: React.FC = () => {
 
       <section id="testimonials" className="section section-alt">
         <div className="container">
-          <div className="section-header centered">
+          <div className="section-header centered reveal-card">
             <span className="section-eyebrow">
               {CLINIC_INFO.rating}★ Across {CLINIC_INFO.reviewCount} Google Reviews
             </span>

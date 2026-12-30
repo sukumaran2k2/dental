@@ -827,41 +827,190 @@ textarea {
   color: var(--text-body);
 }
 
-/* Progressive Scroll Reveal:
-   1) Native CSS Scroll-Driven View Timeline when supported
-   2) IntersectionObserver fallback (.reveal-ready / .is-visible)
-   Default static state is opacity: 1 so content is never hidden without JS or under reduced-motion. */
-@media (prefers-reduced-motion: no-preference) {
-  @supports ((animation-timeline: view()) and (animation-range: entry)) {
-    @keyframes reveal-up-view {
-      from {
-        opacity: 0.25;
-        transform: translateY(24px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
+/* =========================================================
+   Animations
+   ========================================================= */
 
-    .reveal-card {
-      animation: reveal-up-view auto linear both;
-      animation-timeline: view();
-      animation-range: entry 0% cover 24%;
-    }
+/* Hero entrance animations */
+@keyframes hero-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes hero-fade-right {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes hero-scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-title {
+    animation: hero-fade-up 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
   }
 
-  @supports not ((animation-timeline: view()) and (animation-range: entry)) {
-    .reveal-ready .reveal-card {
-      opacity: 0;
-      transform: translateY(22px);
-      transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
-    }
+  .hero-eyebrow {
+    animation: hero-fade-up 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.3s both;
+  }
 
-    .reveal-ready .reveal-card.is-visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
+  .hero-subtitle {
+    animation: hero-fade-up 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.4s both;
+  }
+
+  .hero-cta-row {
+    animation: hero-fade-up 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.55s both;
+  }
+
+  .hero-trust-strip {
+    animation: hero-fade-up 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.65s both;
+  }
+
+  .hero-visual-card {
+    animation: hero-fade-right 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.3s both;
+  }
+}
+
+/* Scroll Reveal — JS IntersectionObserver driven */
+@media (prefers-reduced-motion: no-preference) {
+  .reveal-ready .reveal-card {
+    opacity: 0;
+    transform: translateY(32px);
+    transition:
+      opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .reveal-ready .reveal-card:nth-child(2) { transition-delay: 0.1s; }
+  .reveal-ready .reveal-card:nth-child(3) { transition-delay: 0.2s; }
+  .reveal-ready .reveal-card:nth-child(4) { transition-delay: 0.3s; }
+  .reveal-ready .reveal-card:nth-child(5) { transition-delay: 0.4s; }
+  .reveal-ready .reveal-card:nth-child(6) { transition-delay: 0.5s; }
+  .reveal-ready .reveal-card:nth-child(7) { transition-delay: 0.6s; }
+  .reveal-ready .reveal-card:nth-child(8) { transition-delay: 0.7s; }
+
+  .reveal-ready .reveal-card.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Card hover & interaction effects */
+@media (prefers-reduced-motion: no-preference) {
+  .testimonial-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  }
+
+  .testimonial-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
+    border-color: var(--brand-accent);
+  }
+
+  .comparison-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .comparison-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
+  }
+
+  .ortho-options-panel {
+    transition: box-shadow 0.3s ease;
+  }
+
+  .ortho-options-panel:hover {
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+  }
+
+  .booking-info-panel {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .booking-info-panel:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 40px rgba(15, 76, 92, 0.3);
+  }
+
+  .booking-form-card {
+    transition: box-shadow 0.3s ease;
+  }
+
+  .booking-form-card:hover {
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
+  }
+
+  .floating-pill {
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  }
+
+  .floating-pill:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    border-color: var(--brand-accent);
+  }
+
+  .hero-visual-card {
+    transition: box-shadow 0.3s ease;
+  }
+
+  .hero-visual-card:hover {
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+  }
+
+  .btn {
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .btn:active {
+    transform: scale(0.97);
+  }
+
+  /* Section header elements */
+  .section-header {
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .section-eyebrow {
+    transition: letter-spacing 0.3s ease;
+  }
+
+  .section-eyebrow:hover {
+    letter-spacing: 0.08em;
+  }
+}
+
+
+/* Live dot pulse */
+@keyframes live-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .live-dot {
+    animation: live-pulse 2s ease-in-out infinite;
   }
 }
 

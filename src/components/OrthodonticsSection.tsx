@@ -16,7 +16,7 @@ export const OrthodonticsSection: React.FC<OrthodonticsSectionProps> = ({
   return (
     <section id="orthodontics" className="section ortho-section">
       <div className="container">
-        <div className="section-header centered">
+        <div className="section-header centered reveal-card">
           <span className="section-eyebrow">Orthodontic Treatment • Bringing Teeth Together</span>
           <h2 className="section-title">Tailored braces &amp; clear aligners for every smile</h2>
           <p className="section-lead">
@@ -27,11 +27,11 @@ export const OrthodonticsSection: React.FC<OrthodonticsSectionProps> = ({
 
         {/* 4 Common Problems Treated */}
         <div
-          className="ortho-problems-grid reveal-card"
+          className="ortho-problems-grid"
           aria-label="Common orthodontic conditions treated"
         >
           {ORTHODONTIC_PROBLEMS.map((problem, index) => (
-            <div key={problem.id} className="ortho-problem-card">
+            <div key={problem.id} className="ortho-problem-card reveal-card">
               <div className="ortho-problem-badge" aria-hidden="true">
                 0{index + 1}
               </div>

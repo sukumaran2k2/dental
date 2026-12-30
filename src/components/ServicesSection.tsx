@@ -11,7 +11,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
   return (
     <section id="services" className="section">
       <div className="container">
-        <div className="section-header centered">
+        <div className="section-header centered reveal-card">
           <span className="section-eyebrow">Our Treatments</span>
           <h2 className="section-title">Comprehensive dental care in Kelambakkam</h2>
           <p className="section-lead">
